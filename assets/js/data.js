@@ -27,6 +27,20 @@ window.PORTFOLIO_DATA = {
   },
   "certifications": [
     {
+      "id": "cert-adobe-nasscom-genai",
+      "title": "Adobe Creativity and Gen AI",
+      "issuer": "Adobe · Nasscom (IT-ITeS SSC) · FutureSkills Prime",
+      "category": "AI & GenAI",
+      "date": "2026-12-31",
+      "displayDate": "Dec 2026",
+      "credentialId": "",
+      "verifyUrl": "",
+      "skills": ["Generative AI", "Creative AI", "Adobe", "FutureSkills Prime"],
+      "description": "Certificate of Participation (Course Participation) issued on 31 December 2026 for completing Adobe Creativity and Gen AI, aligned to Competency Standards developed by IT-ITeS Sector Skills Council Nasscom in collaboration with Industry and Government.",
+      "featured": false,
+      "image": "assets/images/certificates/adobe-nasscom-creativity-genai.jpg"
+    },
+    {
       "id": "cert-oracle-oci-arch",
       "title": "Oracle Cloud Infrastructure Certified Architect Associate",
       "issuer": "Oracle University",
